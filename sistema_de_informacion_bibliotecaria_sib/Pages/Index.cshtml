@@ -1,10 +1,38 @@
 ﻿@page
 @model IndexModel
-@{
-    ViewData["Title"] = "Home page";
-}
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<h2 class="mb-4">Panel de Control</h2>
+
+<div class="row">
+
+    <div class="col-md-4">
+        <div class="card dashboard-card">
+            <h5>📚 Libros</h5>
+            <p>Gestión de libros</p>
+            <a href="/Libros/Create" class="btn btn-primary mb-3">
+                LIbros
+            </a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card dashboard-card">
+            <h5>👤 Usuarios</h5>
+            <p>Gestión de usuarios</p>
+            <a href="/Usuario/Create" class="btn btn-primary mb-3">
+                Usuarios
+            </a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card dashboard-card">
+            <h5>🔄 Préstamo</h5>
+            <p>Control de préstamos</p>
+            <a href="/Prestamo/Create" class="btn btn-primary mb-3">
+                Nuevo Préstamo
+            </a>
+        </div>
+    </div>
+
 </div>
